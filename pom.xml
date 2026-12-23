@@ -125,6 +125,13 @@
           <nodePackageSkipDevDependencies>true</nodePackageSkipDevDependencies>
         </configuration>
       </plugin>
+      <plugin>
+        <groupId>ro.sync.compliance</groupId>
+        <artifactId>compliance-mvn-dependency-check-to-sbom</artifactId>
+        <configuration>
+          <tags>jira-wa, jira-versions-latest</tags>
+        </configuration>
+      </plugin>  
     </plugins>
   </build>
 </project>
